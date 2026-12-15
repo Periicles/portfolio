@@ -11,6 +11,10 @@ export default function LanguageSwitcher({ t }: { t: Dictionary['language'] }) {
     return (
         <Link
             href={homePath(t.target)}
+            // Le préchargement de « / » (réécrit vers /fr) renvoie un 404 en
+            // production et pollue la console ; la page est statique, la
+            // navigation reste instantanée sans lui.
+            prefetch={false}
             hrefLang={t.target}
             lang={t.target}
             title={t.label}
