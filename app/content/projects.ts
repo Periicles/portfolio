@@ -11,6 +11,13 @@ export type Project = {
 export const projects: Record<Locale, readonly Project[]> = {
     fr: [
         {
+            title: "Pharmalingo",
+            description: "Application web façon Duolingo pour apprendre les médicaments : molécule (DCI), noms commerciaux et famille pharmacologique. Leçons courtes (QCM, appariement, saisie), 529 molécules sur 12 aires thérapeutiques, decks par service hospitalier, comptes, XP, niveaux, streaks, 29 succès, répétition espacée, amis et classement hebdomadaire. Responsive du 5,4\" au desktop, installable en PWA.",
+            technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "PostgreSQL", "Vitest", "Playwright", "Vercel"],
+            link: "https://pharmalingo.paulragueneau.com",
+            github: "https://github.com/Periicles/Pharmalingo",
+        },
+        {
             title: "NotchBar",
             description: "Application macOS minimaliste qui exploite l'encoche physique du Mac pour afficher la progression de l'événement de calendrier en cours. Six états contextuels révélés au survol, accès au calendrier via EventKit, rendu SwiftUI sans aucune dépendance externe.",
             technologies: ["Swift", "SwiftUI", "EventKit", "AppKit", "SPM"],
@@ -33,6 +40,13 @@ export const projects: Record<Locale, readonly Project[]> = {
         },
     ],
     en: [
+        {
+            title: "Pharmalingo",
+            description: "Duolingo-style web app to learn medications: molecule (INN), brand names and pharmacological family. Short lessons (multiple-choice, matching, typing), 529 molecules across 12 therapeutic areas, decks per hospital service, accounts, XP, levels, streaks, 29 achievements, spaced repetition, friends and a weekly leaderboard. Responsive from a 5.4\" phone to desktop, installable as a PWA.",
+            technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "PostgreSQL", "Vitest", "Playwright", "Vercel"],
+            link: "https://pharmalingo.paulragueneau.com",
+            github: "https://github.com/Periicles/Pharmalingo",
+        },
         {
             title: "NotchBar",
             description: "Minimalist macOS app that turns the Mac's physical notch into a progress bar for the current calendar event. Six contextual states revealed on hover, calendar access through EventKit, SwiftUI rendering with zero external dependencies.",
